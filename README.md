@@ -20,7 +20,6 @@
 
 ##  Sobre mim
 
--  Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na Unicesumar
 -  Foco técnico em **DevOps, infraestrutura em nuvem**, com interesse recorrente em **IA/ML**
 -  Certificado **AZ-900 (Azure Fundamentals)**
 -  Certificações complementares por **Cisco**, **Fundação Bradesco** e **Santander/Alura/FIAP**
