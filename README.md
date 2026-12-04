@@ -20,18 +20,14 @@
 
 ##  Sobre mim
 
--  Foco técnico em **DevOps, infraestrutura em nuvem**, com interesse recorrente em **IA/ML**
 -  Certificado **AZ-900 (Azure Fundamentals)**
--  Certificações complementares por **Cisco**, **Fundação Bradesco** e **Santander/Alura/FIAP**
+-  Certificações complementares por **Cisco**, **DIO**, **Fundação Bradesco** e **Santander/Alura/FIAP**
 
 ##  Stack e ferramentas
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 </p>
 
@@ -39,6 +35,7 @@
 
 - **[Manual do Eleitor 2026](https://github.com/MatheusSSiqueira/Manual-do-Eleitor-2026)** — guia web sobre as eleições no Brasil, com CI/CD via GitHub Actions e publicação automática pelo GitHub Pages.
 - **[Portfolio](https://matheusssiqueira.github.io/portfolio)** — página com hero em estilo terminal, efeito de digitação, HTML semântico, CSS custom properties e um contador de repositórios via API do GitHub em JavaScript puro.
+- **[UCM-Ultimate-Carreira-Marvel](https://github.com/MatheusSSiqueira/UCM-Ultimate-Carreira-Marvel) - Aplicação web com backend em Python, interface estática customizada e pipeline automatizado de qualidade e entrega.
 
 ##  Estatísticas
 
