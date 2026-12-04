@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E91E6&center=true&vCenter=true&width=550&height=100&lines=Ola!+Sou+o+Matheus; Estudante+de+TI; Um+commit+de+cada+vez..." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E91E6&center=true&vCenter=true&width=550&height=100&lines=Ola!+Sou+o+Matheus;Estudante+de+TI;Um+commit+de+cada+vez..." alt="Typing SVG" />
 </a>
 
 <p>
@@ -33,7 +33,7 @@
 
 ##  Projetos em destaque
 
-- **[Manual do Eleitor 2026](https://github.com/MatheusSSiqueira/Manual-do-Eleitor-2026)** — guia web sobre as eleições no Brasil, com CI/CD via GitHub Actions e publicação automática pelo GitHub Pages.
+- [Manual do Eleitor 2026](https://github.com/MatheusSSiqueira/Manual-do-Eleitor-2026)** — guia web sobre as eleições no Brasil, com CI/CD via GitHub Actions e publicação automática pelo GitHub Pages.
 - **[Portfolio](https://matheusssiqueira.github.io/portfolio)** — página com hero em estilo terminal, efeito de digitação, HTML semântico, CSS custom properties e um contador de repositórios via API do GitHub em JavaScript puro.
 - **[UCM-Ultimate-Carreira-Marvel](https://github.com/MatheusSSiqueira/UCM-Ultimate-Carreira-Marvel) - Aplicação web com backend em Python, interface estática customizada e pipeline automatizado de qualidade e entrega.
 
