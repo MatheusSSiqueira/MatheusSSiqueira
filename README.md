@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E91E6&center=true&vCenter=true&width=550&height=100&lines=Ola!+Sou+o+Matheus;Estudante+de+ADS;Focado+em+DevOps+e+Cloud;Um+commit+de+cada+vez..." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E91E6&center=true&vCenter=true&width=550&height=100&lines=Ola!+Sou+o+Matheus; Estudante+de+TI; Um+commit+de+cada+vez..." alt="Typing SVG" />
 </a>
 
 <p>
