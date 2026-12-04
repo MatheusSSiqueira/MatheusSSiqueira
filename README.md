@@ -35,7 +35,7 @@
 
 - [Manual do Eleitor 2026](https://github.com/MatheusSSiqueira/Manual-do-Eleitor-2026)** — guia web sobre as eleições no Brasil, com CI/CD via GitHub Actions e publicação automática pelo GitHub Pages.
 - **[Portfolio](https://matheusssiqueira.github.io/portfolio)** — página com hero em estilo terminal, efeito de digitação, HTML semântico, CSS custom properties e um contador de repositórios via API do GitHub em JavaScript puro.
-- **[UCM-Ultimate-Carreira-Marvel](https://github.com/MatheusSSiqueira/UCM-Ultimate-Carreira-Marvel) - Aplicação web com backend em Python, interface estática customizada e pipeline automatizado de qualidade e entrega.
+- [UCM-Ultimate-Carreira-Marvel](https://github.com/MatheusSSiqueira/UCM-Ultimate-Carreira-Marvel) - Aplicação web com backend em Python, interface estática customizada e pipeline automatizado de qualidade e entrega.
 
 ##  Estatísticas
 
